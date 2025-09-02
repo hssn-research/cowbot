@@ -1,0 +1,10 @@
+{
+	"servers": {
+		"my-mcp-server-5153aa11": {
+			"type": "stdio",
+			"command": "mcp.json",
+			"args": []
+		}
+	},
+	"inputs": []
+}

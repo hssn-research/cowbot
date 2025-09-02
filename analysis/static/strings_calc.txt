@@ -1,0 +1,1002 @@
+!This program cannot be run in DOS mode.
+SHELL32.dll
+SHLWAPI.dll
+gdiplus.dll
+ADVAPI32.dll
+ntdll.DLL
+OLEAUT32.dll
+UxTheme.dll
+ole32.dll
+COMCTL32.dll
+KERNEL32.dll
+USER32.dll
+RPCRT4.dll
+WINMM.dll
+VERSION.dll
+GDI32.dll
+msvcrt.dll
+A_A^A]A\_^]
+UVWATAUAVAWH
+A_A^A]A\_^][
+l$ VWATAUAVH
+ A^A]A\_^
+UVWATAUAVAWH
+A_A^A]A\_^]
+\$ UVWATAUH
+t$ WATAUAVAWH
+A_A^A]A\_
+x ATAUAVH
+t$ WATAUH
+UVWATAUAVAWH
+l$ VWATAUAVH
+A^A]A\_^
+ A_A^A]A\_^]
+t$ WATAUAVAWH
+A_A^A]A\_
+UVWATAUH
+\$0D9\$ 
+UVWATAUAVAWH
+A_A^A]A\_^][
+UVWATAUAWH
+A_A]A\_^][
+ A_A^A]A\_
+t$ WATAUAVAWH
+t$ WATAUH
+UVWATAUH
+ A]A\_^]
+UVWATAUAVAWH
+0A_A^A]A\_^]
+t$ WATAUAVAWH
+ A_A^A]A\_
+VWATAUAVH
+0A^A]A\_^
+WATAUAVAWH
+A_A^A]A\_
+SUVWATAUAVAWH
+(A_A^A]A\_^][
+UVWATAUAVAWH
+A_A^A]A\_^][
+UVWATAUAVH
+pA^A]A\_^][
+UVWATAUAVAWH
+`A_A^A]A\_^]
+UVWATAUH
+0A]A\_^]
+VWATAUAVH
+A^A]A\_^
+x ATAUAVH
+l$ VWATAUAVH
+A^A]A\_^
+\$ UVWATAUH
+SUVWATAUAVAWH
+(A_A^A]A\_^][
+l$ VWATH
+UVWATAUAVH
+ A^A]A\_^][
+l$ VWATH
+UVWATAUAVH
+ A^A]A\_^][
+UVWATAUAWH
+ A_A]A\_^][
+l$ VWATH
+SUVWATAUAVAWH
+8A_A^A]A\_^][
+\$ UVWATAUH
+ A]A\_^]
+\$ UVWATAUH
+ A]A\_^]
+UVWATAUAVAWH
+A_A^A]A\_^][
+WATAUAVAWH
+A_A^A]A\_
+UVWATAUAVAWH
+ A_A^A]A\_^]
+WATAUAVAWH
+\$TD+\$LE
+oA@D+\$L
+A_A^A]A\_
+UVWATAUAVAWH
+PA_A^A]A\_^]
+UVWATAUAVAWH
+`A_A^A]A\_^]
+UVWATAUAVAWH
+@A_A^A]A\_^]
+t$ WATAUAVAWH
+A_A^A]A\_
+UVWATAUAVAWH
+@A_A^A]A\_^]
+ A_A^A]A\_
+t$ WATAUAVAWH
+L$H+T$D+L$@
+UVWATAUAVAWH
+A_A^A]A\_^][
+WATAUAVAWH
+A_A^A]A\_
+WATAUAVAWH
+\$L+\$DA
+A_A^A]A\_
+WATAUAVAWH
+A_A^A]A\_
+UVWATAUAVAWH
+A_A^A]A\_^]
+UVWATAUAVAWH
+A_A^A]A\_^][
+WATAUAVAWH
+0A_A^A]A\_
+UVWATAUAVH
+A^A]A\_^][
+x ATAUAWH
+WATAUAVAWH
+ A_A^A]A\_
+WATAUAVAWH
+A_A^A]A\_
+UVWATAUAVAWH
+ A_A^A]A\_^]
+UVWATAUAVAWH
+8A_A^A]A\_^][H
++L$(+D$$L
+UVWATAUH
+@A]A\_^]
+D$P+D$H;
+SUVWATAUAVAWH
+8A_A^A]A\_^][
+HD!HH!HL!HP!HT
+SVWATAUH
+pA]A\_^[
+VWAUAVAWH
+A_A^A]_^
+UVWATAUAVAW
+x ATAUAVH
+d$X+l$DD+d$HE
+x ATAUAVH
+WATAUAVAWH
+A_A^A]A\_
+SVWATAUAVAWH
+PA_A^A]A\_^[
+L$ SUVWH
+x ATAUAVH
+Hct$,H;s
+HcT$hH;S
+UVWATAUAVAWH
+ A_A^A]A\_^]
+WATAUAVAWH
+ A_A^A]A\_
+VWATAUAVH
+L$hfD90t
+ A^A]A\_^
+UVWAUAVH
+0A^A]_^]
+VWATAUAVH
+\$`fD9l$`t?H
+A^A]A\_^
+\$l+L$`+\$dD
+\$X+L$H+\$LD+\$P
+l$\+l$TA
+D+\$<+D$8
+D$<D+D$D
+T$8+L$@+T$@
+SUVWATAUAVAWH
+A_A^A]A\_^][
+WATAUAVAWH
+A_A^A]A\_
+SVWATAUH
+`A]A\_^[
+t$ WATAVH
+VWATAUAVH
+A^A]A\_^
+t$ WATAUAVAWH
+A_A^A]A\_
+WATAUAVAWH
+A_A^A]A\_H
+WATAUAVAWH
+A_A^A]A\_
+UVWATAWH
+UVWATAUH
+tiH9] tcH
+UVWATAUAVAWH
+ A_A^A]A\_^]H
+x ATAUAVH
+A_A^A]A\_^]
+SUVWATAUAVAWH
+l$XD;l$P}
+A_A^A]A\_^][
+UVWATAUAVAWH
+UVWATAUAVAWH
+A_A^A]A\_^]
+WATAUAVAWH
+A_A^A]A\_
+VWATAUAVH
+0A^A]A\_^
+UVWATAUAVAWH
+t!fD9#t	f9
+fD9!t	f9
+A_A^A]A\_^]
+WATAUAVAWH
+ A_A^A]A\_
+x ATAUAVH
+x ATAUAVH
+0A]A\_^]
+h VWATAUAVH
+0A^A]A\_^
+UVWATAUAVAWH
+A_A^A]A\_^]
+VWATAUAVH
+T$L+L$@D
+A^A]A\_^
+t$ WATAUH
+l$ VWATH
+p WATAUH
+VWATAUAVH
+A^A]A\_^
+D$(!T$ 3
+D$`L;D$hu
+H;\$`u0H
+D9M0tDH;u
+\$ D;\$(
++L$8+T$0
+c9s$tY9s,t
+tI9s8tGHc
+u!9s,u)HcK<
+v\fD9#tV
+D$8H98t	H
+D$(H98t	H
+D$8H98t	H
+D$8H98t	H
+gfffffffI
+D$PH9l$hL
+gfffffffI
+x6;{@}1H
+SUVWATAUAWH
+A_A]A\_^][
+^-fD9\$ u5H
+x ATAUAVH
+VWATAUAVH
+A^A]A\_^
+UVWATAUAVAWH
+A_A^A]A\_^]
+UVWATAUAVAWH
+@A_A^A]A\_^]
+UVWATAUH
+PA]A\_^]
+WATAUAVAWH
+A_A^A]A\_
+WATAUAVAWH
+A_A^A]A\_
+t$ WATAUAVAWH
+A_A^A]A\_
+WATAUAVAWH
+A_A^A]A\_
+l$ VWATH
+WATAUAVAWH
+A_A^A]A\_
+UVWATAUAVAWH
+K0H9K8udH+
+A_A^A]A\_^]
+WATAUAVAWH
+ A_A^A]A\_
+\$,D9\$<~
+f9|$`tyH
+l$ VWATH
+x ATAUAWH
+UVWATAUAVAWH
+@A_A^A]A\_^]
+l$ VWATH
+\$8L9\$0L
+\$8L9\$0L
+\$8L9\$0L
+\$HL9\$@L
+\$HL9\$@L
+\$HL9\$@L
+UVWATAUAVAWH
+A_A^A]A\_^]
+UVWATAUH
+pA]A\_^]
+UVWATAUAVAWH
+gfffffffH
+A_A^A]A\_^]
+UVWATAUAVAWH
+gfffffffH
+A_A^A]A\_^]
+VWATAUAWH
+A_A]A\_^
+VWATAVAWH
+A_A^A\_^
+VWATAUAVH
+A^A]A\_^
+UVWATAUAVAWH
+A_A^A]A\_^]
+gfffffffM
+x ATAUAVH
+t$ WATAUH
+AHH90tmL
+A@I90trH
+UVWATAUAVAWH
+A_A^A]A\_^][
+UVWATAUH
+A]A\_^][
+UVWATAUH
+A]A\_^][
+UVWATAUAVAWH
+A_A^A]A\_^][
+UVWATAUAVH
+A^A]A\_^][
+UVWATAUAVH
+A^A]A\_^][
+UVWATAUAVH
+D$PH9D$8t
+A^A]A\_^][
+UVWATAUAVH
+D$PH9D$8t
+A^A]A\_^][
+UVWATAUAVH
+D$HH9D$0t
+pA^A]A\_^][
+UVWATAUAVH
+D$HH9D$0t
+pA^A]A\_^][
+SUVWATAUH
+D$PH9D$8t
+A]A\_^][
+SUVWATAUH
+D$PH9D$8t
+A]A\_^][
+SUVWATAUH
+D$PH9D$8t
+A]A\_^][
+UVWATAUH
+D$PH9D$8t
+A]A\_^][
+SVWATAUAVAWH
+gfffffff
+gfffffffI
+A_A^A]A\_^[
+UVWATAUAVAWH
+A_A^A]A\_^][
+UVWATAUAVAWH
+A_A^A]A\_^][
+UVWATAUAVAWH
+f;\$8u%E3
+tjD8L$<u
+A_A^A]A\_^][
+UVWATAUAVAWH
+f;\$Lu!A
+D8\$@uQI;
+A_A^A]A\_^][
+UVWATAUH
+0A]A\_^]
+` AUAVAWH
+UVWATAUAVAWH
+`A_A^A]A\_^]
+VWATAUAVH
+@A^A]A\_^
+WATAUAVAWH
+0A_A^A]A\_
+UVWATAUAVH
+PA^A]A\_^][
+VWATAUAVH
+A^A]A\_^
+s WATAUAVAWH
+A_A^A]A\_
+H UVWATAUAVAWH
+A_A^A]A\_^]
+UVWATAUAVAWH
+A_A^A]A\_^]
+UVWATAUAVAWH
+PA_A^A]A\_^]
+VWATAUAVH
+gfffffffH
+L9d$PrUH
+L9d$PrUH
+|$`L9d$Pr
+A^A]A\_^
+gfffffffH
+VWATAUAWH
+A_A]A\_^
+VWATAUAVH
+A^A]A\_^
+VWATAUAVH
+A^A]A\_^
+UVWATAUH
+UVWATAUH
+pA]A\_^]
+l$ VWATH
+l$ VWATH
+D$pD8hit
+D$pD8hIt
+UVWATAUH
+@A]A\_^]
+t$ WATAUH
+t$ WATAUH
+UVWATAUH
+VWATAUAVH
+@A^A]A\_^
+\$ UVWATAUH
+ A]A\_^]
+\$ UVWATAUH
+ A]A\_^]
+UVWATAUAVAWH
+ A_A^A]A\_^]
+UVWATAUH
+ A]A\_^]
+UVWATAUH
+ A]A\_^]
+D$0H98t	H
+SUVWATAUAVAWH
+XA_A^A]A\_^][
+SUVWATAUAVAWH
+<xt(<Xu(
+H+L$ x8H
+8A_A^A]A\_^][
+p WATAUH
+UVWATAUH
+@A]A\_^]
+UVWATAUAVAWH
+`A_A^A]A\_^]
+UVWATAUAVAWH
+`A_A^A]A\_^]
+x ATAUAVH
+]hH;]`t,3
+]PH;]`t,3
+u@H;u8t2H
+calc.pdb
+IsProcessDPIAware
+string too long
+invalid string position
+0123456789abcdefghijklmnopqrstuvwxyz
+Invalid parameter passed to C runtime function.
+bad allocation
+vector<T> too long
+invalid vector<T> subscript
+map/set<T> too long
+invalid map/set<T> iterator
+base class function not implemented... yet
+Statistics
+ios_base::badbit set
+ios_base::failbit set
+ios_base::eofbit set
+0123456789abcdefABCDEF
+AdjustCalendarDate
+ConvertCalDateTimeToSystemTime
+ConvertSystemTimeToCalDateTime
+GetCalendarMonthsInYear
+GetCalendarDaysInMonth
+GetCalendarDifferenceInDays
+CompareCalendarDates
+WindowsCodecs.dll
+WICCreateImagingFactory_Proxy
+msvcrt.dll
+GDI32.dll
+VERSION.dll
+WINMM.dll
+RPCRT4.dll
+USER32.dll
+KERNEL32.dll
+ntdll.dll
+COMCTL32.dll
+ole32.dll
+UxTheme.dll
+OLEAUT32.dll
+ADVAPI32.dll
+gdiplus.dll
+SHLWAPI.dll
+SHELL32.dll
+SHGetSpecialFolderPathW
+SHGetFolderPathW
+ShellAboutW
+ShellExecuteExW
+GdipCloneImage
+GdipCreateBitmapFromScan0
+GdipCreateHBITMAPFromBitmap
+GdipCreateFromHDC
+GdipDrawImageRectI
+GdipCreateBitmapFromHBITMAP
+GdipCloneBitmapAreaI
+GdipSetPageUnit
+GdipFillRectangleI
+GdipDeletePen
+GdipCreatePen1
+GdipDisposeImage
+GdipCreateSolidFill
+GdipDeleteBrush
+GdipAlloc
+GdipFree
+GdiplusShutdown
+GdiplusStartup
+GdipDrawArcI
+GdipSetSmoothingMode
+GdipSetInterpolationMode
+GdipDeleteGraphics
+GdipDrawLineI
+GdipGetImageGraphicsContext
+RegEnumKeyExW
+RegOpenKeyExW
+RegEnumValueW
+RegGetValueW
+RegDeleteKeyW
+RegQueryInfoKeyW
+RegQueryValueExW
+RegSetValueExW
+QueryServiceConfigW
+OpenServiceW
+OpenSCManagerW
+CloseServiceHandle
+EventUnregister
+EventRegister
+RegCloseKey
+RegCreateKeyExW
+EventWrite
+IsThemeActive
+CoUninitialize
+CoInitialize
+CoCreateInstance
+ImageList_Destroy
+ImageList_Create
+ImageList_Add
+CreatePropertySheetPageW
+PropertySheetW
+WinSqmAddToStreamEx
+RtlInitUnicodeString
+WinSqmAddToStream
+WinSqmIncrementDWORD
+NtQueryLicenseValue
+lstrlenA
+GetStartupInfoW
+OutputDebugStringA
+RtlVirtualUnwind
+RtlLookupFunctionEntry
+RtlCaptureContext
+SetUnhandledExceptionFilter
+QueryPerformanceCounter
+GetTickCount
+GetCurrentThreadId
+WideCharToMultiByte
+GetVersionExA
+DeleteCriticalSection
+GetCurrentProcessId
+LeaveCriticalSection
+GetModuleHandleW
+SizeofResource
+LockResource
+LoadResource
+FindResourceW
+FindResourceExW
+GetSystemTime
+WaitForSingleObject
+CreateEventW
+CreateThread
+ResetEvent
+SetEvent
+CloseHandle
+GlobalSize
+GlobalLock
+GlobalUnlock
+GlobalAlloc
+lstrcmpW
+GlobalFindAtomW
+GetLastError
+MultiByteToWideChar
+GetLocalTime
+GetDateFormatW
+GetLocaleInfoW
+WritePrivateProfileStringW
+GetPrivateProfileStringW
+lstrcmpiW
+LoadLibraryW
+GetProcAddress
+GetLocaleInfoEx
+FreeLibrary
+LoadLibraryExA
+DelayLoadFailureHook
+HeapAlloc
+GetCurrentProcess
+HeapFree
+GetProcessHeap
+Wow64DisableWow64FsRedirection
+GetVersionExW
+Wow64RevertWow64FsRedirection
+GetFileAttributesW
+GetModuleFileNameW
+FreeLibraryAndExitThread
+IsWow64Process
+LocalFree
+LocalAlloc
+LocalReAlloc
+GetProfileStringW
+lstrlenW
+CompareStringW
+RegisterApplicationRecoveryCallback
+ApplicationRecoveryInProgress
+ApplicationRecoveryFinished
+RegisterApplicationRestart
+GetTempFileNameW
+SystemTimeToFileTime
+CompareFileTime
+FileTimeToSystemTime
+CreateFileW
+DeleteFileW
+GetSystemTimeAsFileTime
+TerminateProcess
+UnhandledExceptionFilter
+HeapDestroy
+HeapReAlloc
+HeapSize
+RaiseException
+EnterCriticalSection
+InitializeCriticalSection
+SetWindowLongW
+SetWindowLongPtrW
+GetWindowLongPtrW
+EnableWindow
+GetWindowTextLengthW
+GetWindowTextW
+PostMessageW
+IsWindowEnabled
+CharNextA
+IsClipboardFormatAvailable
+GetMenuState
+GetFocus
+OpenClipboard
+GetClipboardData
+InvalidateRect
+CloseClipboard
+EmptyClipboard
+SetClipboardData
+PostQuitMessage
+DefWindowProcW
+LoadAcceleratorsW
+InsertMenuItemW
+RegisterClassExW
+SetWindowPlacement
+SetForegroundWindow
+GetMessageW
+TranslateAcceleratorW
+GetMessageExtraInfo
+TranslateMessage
+DispatchMessageW
+GetKeyState
+IsDialogMessageW
+GetClassNameW
+ReleaseDC
+GetSystemMetrics
+GetWindowLongW
+DrawTextW
+EnumChildWindows
+SetPropW
+SystemParametersInfoW
+GetWindowPlacement
+UpdateWindow
+SendDlgItemMessageW
+IsDlgButtonChecked
+MoveWindow
+SetDlgItemInt
+GetDlgItemInt
+SetClassLongW
+GetNextDlgTabItem
+MonitorFromWindow
+GetMonitorInfoW
+OffsetRect
+EqualRect
+MonitorFromRect
+GetClassWord
+EnumDesktopWindows
+EnumDisplayMonitors
+IntersectRect
+CopyRect
+CreateDialogParamW
+GetProcessDefaultLayout
+CreatePopupMenu
+TrackPopupMenu
+GetAncestor
+FindWindowW
+DialogBoxParamW
+CheckMenuItem
+GetSysColor
+SetClassLongPtrW
+GetClassLongPtrW
+EndDialog
+SetWindowPos
+GetDlgItem
+GetWindowRect
+SendMessageW
+MessageBeep
+LoadCursorW
+SetCursor
+DrawMenuBar
+SetMenuItemInfoW
+AppendMenuW
+LoadStringW
+GetSubMenu
+RemoveMenu
+CheckMenuRadioItem
+SetFocus
+MapWindowPoints
+EnableMenuItem
+GetParent
+GetClientRect
+LoadImageW
+UnregisterClassA
+FillRect
+SetWindowTextW
+ShowWindow
+CreateWindowExW
+CheckRadioButton
+DestroyWindow
+UuidToStringW
+RpcStringFreeW
+UuidCreate
+timeGetTime
+VerQueryValueW
+GetFileVersionInfoSizeExW
+GetFileVersionInfoExW
+CreatePatternBrush
+DeleteObject
+SetBkMode
+SelectObject
+GetTextExtentPointW
+DeleteDC
+GetRgnBox
+CreateSolidBrush
+GetTextMetricsW
+GetTextExtentPoint32W
+GetObjectW
+ExtCreatePen
+MoveToEx
+CreateCompatibleBitmap
+CreateRectRgn
+CreateRectRgnIndirect
+SetRectRgn
+CombineRgn
+EqualRgn
+CreateDIBSection
+CreateFontIndirectW
+CreateCompatibleDC
+GetDeviceCaps
+SetTextColor
+GetStockObject
+SetBkColor
+_i64tow_s
+sprintf_s
+_strtoi64
+_strtoui64
+difftime
+__C_specific_handler
+??0exception@@QEAA@AEBQEBDH@Z
+_CxxThrowException
+_callnewh
+__CxxFrameHandler3
+setlocale
+__pctype_func
+___lc_codepage_func
+___lc_handle_func
+localeconv
+___mb_cur_max_func
+__mb_cur_max
+__crtGetStringTypeW
+__crtLCMapStringW
+__uncaught_exception
+__getmainargs
+_XcptFilter
+_ismbblead
+_initterm
+_amsg_exit
+__setusermatherr
+_commode
+__set_app_type
+??1type_info@@UEAA@XZ
+__dllonexit
+?terminate@@YAXXZ
+iswalpha
+iswdigit
+_wcslwr_s
+_wcsnicmp
+_wcsicmp
+_vsnwprintf
+wcscat_s
+wcscpy_s
+mbstowcs_s
+isxdigit
+_purecall
+??0exception@@QEAA@XZ
+memmove_s
+??0exception@@QEAA@AEBQEBD@Z
+??1exception@@UEAA@XZ
+?what@exception@@UEBAPEBDXZ
+memcpy_s
+??0exception@@QEAA@AEBV0@@Z
+.?AVexception@@
+.?AVbad_alloc@std@@
+.?AVlogic_error@std@@
+.?AVlength_error@std@@
+.?AVCAtlException@ATL@@
+.?AVout_of_range@std@@
+.?AVruntime_error@std@@
+.?AVfailure@ios_base@std@@
+.?AV_com_error@@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    name="Microsoft.Windows.Shell.calc"
+    processorArchitecture="amd64"
+    version="5.1.0.0"
+    type="win32"/>
+<description>Windows Shell</description>
+<dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type="win32"
+            name="Microsoft.Windows.Common-Controls"
+            version="6.0.0.0"
+            processorArchitecture="*"
+            publicKeyToken="6595b64144ccf1df"
+            language="*"
+        />
+    </dependentAssembly>
+</dependency>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+<application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+        <dpiAware  xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</dpiAware>
+    </windowsSettings>
+</application>
+</assembly>
+)rC )tE )uG )wH!)xJ")zJ"){L#)}N#)
+J$)}I$)|H$)zF#)zF#)xE#)wD")uC!)tB )sA )s@ )r@
+ggvvwggvvwggvvwggvvw
+gffvggfvfvgfvvvvvg
+wwwwwwwwwwwwwwx
+n|~v~|~v~v
+gwwwwwww
+|vwgwwwvvvvv
+vvvvvvvvvw
+vvvvvvvv
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+MLMMMMMMMM
+MMMMMMMMM
+1121266667677=7=7===?????????????7?
+0??GGGGGGIIIIuu{u{{{{{{}{}{||{||||{=
+ccbbbbfddfffhhhiiikklllnn
+]c]ccccccdddfffehhhiikkklllnn
+]]c]cccccccdcdddfffhghhiikkkllll
+h_]]]c__]c]ccccddddfffhghhiiiik
+)$)$%)00*060666=====>G>Gttuzzt*
+%%%*******11v
+<////////////////////////////w
+QQPQQSSSSTUUUU
+QPPSSQSSTSTTT
+K+,1,55555566@@6@@@@A@@@@@>
+acdddeeffggiikllm
+aaaccdddeeffhhiikllm
+(+(+,//>><KKpLrtzzy,
+}LLLDDDBDIBIBBB@@;;;4;////))(9
+|HHJJLLOO|
+LLPPPPyy
+<#####! #     #  v
+pZZ\_aabdghik
+paZZZZ\_aabdghik
+mmmmmnnnn>n>>">""z
+uEEEEEEBBB8855/5//,&7
+#ppooprrrwwy|||
+oDDFFHHgo|||
+wHgglllq|
+_RRTTUVXXZZZ[7
+i_____=;=;999d
+bbCBBB@>>>200,)*
+I..0046:IV
+F*!**+0<$V
+I0`+`0`<$V
+Z@;;<<<<KO
+bOIIIKFGCO
+>6441111,5
+>iiiiiigg7
+>igbZOFDi6
+?jie_UIFg7
+>ijieZUKi:	
+?'%%%%%%&:
+ a[[[bba[VV
+JPIRinZA
+u+<_\ DA
+<	eEgPXZ*
+y<n+:\{"
+jygvCkQ?
+G0x' A	l
+' :@/<^Q
+NYPTcuw$
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+~#1?>xoE
+Z>8bmR"|
+OiCCPPhotoshop ICC profile
+5Url]GOqE
+OiCCPPhotoshop ICC profile
+.q2Cq;=\
+/rbaa3vg
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+lPglul{g?
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+X8iov@|-
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+!$^6B$1!
+OiCCPPhotoshop ICC profile
+bVUJBl5$
+OiCCPPhotoshop ICC profile
+-m7aG+L"
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+9`4|&`E-
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+qss3O.Q.
+OiCCPPhotoshop ICC profile
+EHPM@z`v
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+:`;WoVh`
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+)^#`;5 G
+jdy=N\zj
+p0)[j8(&
+RV&@$@"$3
+"r0DoY@ 
+OiCCPPhotoshop ICC profile
+t`"AmHw&
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+B<$$.HpB
+Fh17IPaQ
+MGkRy3Mv
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile
+OiCCPPhotoshop ICC profile

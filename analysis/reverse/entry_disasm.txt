@@ -1,0 +1,120 @@
+            ;-- rip:
+┌ 610: entry0 ();
+│ afv: vars(10:sp[0x18..0xc0])
+│           0x10001b9b8      4883ec28       sub rsp, 0x28
+│           0x10001b9bc      e867f5ffff     call fcn.10001af28
+│           0x10001b9c1      4883c428       add rsp, 0x28
+│       ┌─< 0x10001b9c5      eb09           jmp 0x10001b9d0
+        │   0x10001b9c7      90             nop
+        │   0x10001b9c8      90             nop
+        │   0x10001b9c9      90             nop
+        │   0x10001b9ca      90             nop
+        │   0x10001b9cb      90             nop
+        │   0x10001b9cc      90             nop
+        │   0x10001b9cd      90             nop
+        │   0x10001b9ce      90             nop
+        │   0x10001b9cf      90             nop
+│       │   ; CODE XREF from entry0 @ 0x10001b9c5(x)
+│       └─> 0x10001b9d0      4889742408     mov qword [var_8h], rsi
+│           0x10001b9d5      48897c2410     mov qword [var_10h], rdi
+│           0x10001b9da      4154           push r12
+│           0x10001b9dc      4881ecb000..   sub rsp, 0xb0
+│           0x10001b9e3      8364242000     and dword [var_20h], 0
+│           0x10001b9e8      488d4c2440     lea rcx, [lpStartupInfo]   ; LPSTARTUPINFOW lpStartupInfo
+│           0x10001b9ed      ff1595680400   call qword [sym.imp.KERNEL32.dll_GetStartupInfoW] ; [0x100062288:8]=0x78d412d0 reloc.KERNEL32.dll_GetStartupInfoW ; VOID GetStartupInfoW(LPSTARTUPINFOW lpStartupInfo)
+│           0x10001b9f3      90             nop
+│           0x10001b9f4      65488b0425..   mov rax, qword gs:[0x30]
+│           0x10001b9fd      488b7808       mov rdi, qword [rax + 8]
+│           0x10001ba01      33f6           xor esi, esi
+│           ; CODE XREF from entry0 @ 0x10003c8d3(x)
+│           0x10001ba03      33c0           xor eax, eax
+│           0x10001ba05      f0480fb13d..   lock cmpxchg qword [0x100073048], rdi
+│       ┌─< 0x10001ba0e      0f85a50e0200   jne 0x10003c8b9
+│       │   ; CODE XREF from entry0 @ 0x10003c8c3(x)
+│       │   0x10001ba14      8b0592760500   mov eax, dword [0x1000730ac] ; [0x1000730ac:4]=0
+│       │   0x10001ba1a      83f801         cmp eax, 1                 ; 1
+│      ┌──< 0x10001ba1d      0f84b50e0200   je 0x10003c8d8
+│      ││   0x10001ba23      8b0583760500   mov eax, dword [0x1000730ac] ; [0x1000730ac:4]=0
+│      ││   0x10001ba29      85c0           test eax, eax
+│     ┌───< 0x10001ba2b      0f85be0e0200   jne 0x10003c8ef
+│     │││   0x10001ba31      c705717605..   mov dword [0x1000730ac], 1 ; [0x1000730ac:4]=0
+│     │││   0x10001ba3b      4c8d255683..   lea r12, [0x100063d98]
+│     │││   0x10001ba42      488d3d3783..   lea rdi, [0x100063d80]
+│     │││   0x10001ba49      48897c2438     mov qword [var_38h], rdi
+│     │││   0x10001ba4e      89442430       mov dword [var_30h], eax
+│     │││   ; CODE XREF from entry0 @ 0x10001ba72(x)
+│    ┌────> 0x10001ba52      493bfc         cmp rdi, r12
+│   ┌─────< 0x10001ba55      731d           jae 0x10001ba74
+│   │╎│││   0x10001ba57      85c0           test eax, eax
+│  ┌──────< 0x10001ba59      7519           jne 0x10001ba74
+│  ││╎│││   0x10001ba5b      488b0f         mov rcx, qword [rdi]
+│  ││╎│││   0x10001ba5e      4885c9         test rcx, rcx
+│ ┌───────< 0x10001ba61      7406           je 0x10001ba69
+│ │││╎│││   0x10001ba63      ffd1           call rcx
+│ │││╎│││   0x10001ba65      89442430       mov dword [var_30h], eax
+│ │││╎│││   ; CODE XREF from entry0 @ 0x10001ba61(x)
+│ └───────> 0x10001ba69      4883c708       add rdi, 8
+│  ││╎│││   0x10001ba6d      48897c2438     mov qword [var_38h], rdi
+│  ││└────< 0x10001ba72      ebde           jmp 0x10001ba52
+│  ││ │││   ; CODE XREFS from entry0 @ 0x10001ba55(x), 0x10001ba59(x)
+│  └└─────> 0x10001ba74      85c0           test eax, eax
+│    ┌────< 0x10001ba76      0f85690e0200   jne 0x10003c8e5
+│    ││││   ; CODE XREFS from entry0 @ 0x10003c8e0(x), 0x10003c8f9(x)
+│    ││││   0x10001ba7c      8b052a760500   mov eax, dword [0x1000730ac] ; [0x1000730ac:4]=0
+│    ││││   0x10001ba82      83f801         cmp eax, 1                 ; 1
+│   ┌─────< 0x10001ba85      751d           jne 0x10001baa4
+│   │││││   0x10001ba87      488d15ea82..   lea rdx, [0x100063d78]
+│   │││││   0x10001ba8e      488d0d1382..   lea rcx, [0x100063ca8]
+│   │││││   0x10001ba95      e882f4ffff     call sub.msvcrt.dll__initterm
+│   │││││   0x10001ba9a      c705087605..   mov dword [0x1000730ac], 2 ; [0x1000730ac:4]=0
+│   │││││   ; CODE XREF from entry0 @ 0x10001ba85(x)
+│   └─────> 0x10001baa4      85f6           test esi, esi
+│   ┌─────< 0x10001baa6      7509           jne 0x10001bab1
+│   │││││   0x10001baa8      33c0           xor eax, eax
+│   │││││   0x10001baaa      4887059775..   xchg qword [0x100073048], rax
+│   │││││   ; CODE XREF from entry0 @ 0x10001baa6(x)
+│   └─────> 0x10001bab1      48833dd79c..   cmp qword [0x100075790], 0 ; [0x100075790:8]=0
+│    ││││   0x10001bab9      0f853f0e0200   jne 0x10003c8fe
+│    ││││   ; CODE XREFS from entry0 @ 0x10003c90c(x), 0x10003c922(x)
+│    ││││   0x10001babf      488b050a70..   mov rax, qword [sym.imp.msvcrt.dll__acmdln] ; [0x100062ad0:8]=0x7ff757310b0
+│    ││││   0x10001bac6      488b38         mov rdi, qword [rax]
+│    ││││   0x10001bac9      48897c2428     mov qword [var_28h], rdi
+│    ││││   0x10001bace      8b742420       mov esi, dword [var_20h]
+│    ││││   ; CODE XREF from entry0 @ 0x10001baf9(x)
+│    ││││   0x10001bad2      803f20         cmp byte [rdi], 0x20
+│    ││││   0x10001bad5      7624           jbe 0x10001bafb
+│    ││││   ; CODE XREF from entry0 @ 0x10001bb02(x)
+│    ││││   0x10001bad7      803f22         cmp byte [rdi], 0x22       ; '\"'
+│    ││││   0x10001bada      0f8492cbffff   je 0x100018672
+│    ││││   ; CODE XREF from entry0 @ 0x10001867f(x)
+│    ││││   0x10001bae0      0fb60f         movzx ecx, byte [rdi]
+│    ││││   0x10001bae3      ff15d76f0400   call qword [sym.imp.msvcrt.dll__ismbblead] ; [0x100062ac0:8]=0x7ff756a7bd4
+│    ││││   0x10001bae9      85c0           test eax, eax
+│    ││││   0x10001baeb      0f854d0e0200   jne 0x10003c93e
+│    ││││   ; CODE XREF from entry0 @ 0x10003c946(x)
+│    ││││   0x10001baf1      48ffc7         inc rdi
+│    ││││   0x10001baf4      48897c2428     mov qword [var_28h], rdi
+│    ││││   0x10001baf9      ebd7           jmp 0x10001bad2
+│    ││││   ; CODE XREF from entry0 @ 0x10001bad5(x)
+│    ││││   0x10001bafb      803f00         cmp byte [rdi], 0
+│    ││││   0x10001bafe      7404           je 0x10001bb04
+│    ││││   0x10001bb00      85f6           test esi, esi
+│    ││││   0x10001bb02      75d3           jne 0x10001bad7
+│    ││││   ; CODE XREFS from entry0 @ 0x10001bafe(x), 0x10001bb1e(x)
+│    ││││   0x10001bb04      803f00         cmp byte [rdi], 0
+│    ││││   0x10001bb07      0f84dae4ffff   je 0x100019fe7
+│    ││││   0x10001bb0d      803f20         cmp byte [rdi], 0x20
+│    ││││   0x10001bb10      0f87d1e4ffff   ja 0x100019fe7
+│    ││││   0x10001bb16      48ffc7         inc rdi
+│    ││││   0x10001bb19      48897c2428     mov qword [var_28h], rdi
+│    ││││   0x10001bb1e      ebe4           jmp 0x10001bb04
+│    ││││   ; CODE XREF from fcn.10001bb30 @ 0x10001bb90(x)
+│    ││││   0x10001bb20      488d4708       lea rax, [rdi + 8]
+│    ││││   0x10001bb24      eb72           jmp 0x10001bb98
+     ││││   0x10001bb26      90             nop
+     ││││   0x10001bb27      90             nop
+     ││││   0x10001bb28      90             nop
+     ││││   0x10001bb29      90             nop
+     ││││   0x10001bb2a      90             nop
+     ││││   0x10001bb2b      90             nop
+     ││││   0x10001bb2c      90             nop

@@ -1,0 +1,35 @@
+{
+  "target": "calc.exe",
+  "analysis": {
+    "static": [
+      "strings -n 8 calc.exe > strings_calc.txt",
+      "objdump -d calc.exe > disasm_calc.txt",
+      "objdump -x calc.exe > headers_calc.txt",
+      "readelf -h calc.exe",
+      "readelf -s calc.exe"
+    ],
+    "reverse": [
+      "r2 -A calc.exe",
+      "aaa",
+      "afl",
+      "iz",
+      "pdf @ main"
+    ],
+    "dynamic": [
+      "strace -f -o trace_calc.log ./calc.exe",
+      "strace -e open,read,write ./calc.exe",
+      "ltrace -o ltrace_calc.log ./calc.exe"
+    ],
+    "forensics": [
+      "vol.py -f memdump.raw windows.pslist",
+      "vol.py -f memdump.raw windows.cmdline",
+      "vol.py -f memdump.raw windows.malfind",
+      "vol.py -f memdump.raw windows.netstat"
+    ],
+    "sandbox": [
+      "cuckoo submit calc.exe",
+      "cuckoo status",
+      "cuckoo process <TASK_ID>"
+    ]
+  }
+}

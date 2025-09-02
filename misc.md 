@@ -1,0 +1,60 @@
+## project = software analysis on calc.exe
+## use tools to do the analysis process = start with "
+
+### 🔹 1. **radare2 / rizin** (reverse engineering)
+
+```bash
+r2 -A malware.bin          # auto analyze binary
+aaa                        # deep analysis inside r2
+pdf @ main                 # print disassembly of main
+iz                         # list strings
+afl                        # list functions
+```
+
+---
+
+### 🔹 2. **binutils (objdump / readelf / strings)**
+
+```bash
+objdump -d malware.bin     # disassemble binary
+objdump -x malware.bin     # display headers
+readelf -h malware.bin     # show ELF header
+readelf -s malware.bin     # show symbol table
+strings -n 8 malware.bin   # extract printable strings (min 8 chars)
+```
+
+---
+
+### 🔹 3. **Volatility3** (memory forensics)
+
+```bash
+vol.py -f memdump.raw windows.pslist        # list processes
+vol.py -f memdump.raw windows.netstat       # network connections
+vol.py -f memdump.raw windows.malfind       # detect injected code
+vol.py -f memdump.raw windows.hashdump      # extract hashes
+vol.py -f memdump.raw windows.cmdline       # process command lines
+```
+
+---
+
+### 🔹 4. **strace / ltrace** (runtime tracing)
+
+```bash
+strace -f -o trace.log ./malware.bin        # trace system calls
+strace -e open,read,write ./malware.bin     # trace only file I/O
+ltrace -o ltrace.log ./malware.bin          # trace library calls
+ltrace -e malloc,free,strcmp ./malware.bin  # trace selected functions
+```
+
+---
+
+### 🔹 5. **Cuckoo Sandbox (CLI mode)**
+
+```bash
+cuckoo -d                     # start in debug mode
+cuckoo submit malware.bin      # submit malware sample
+cuckoo status                  # check task status
+cuckoo process 123             # view report of task ID 123
+cuckoo clean                   # clean analysis environment
+```
+"
